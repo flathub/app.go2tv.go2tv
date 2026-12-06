@@ -144,7 +144,7 @@ modules:
   - name: go2tv
     buildsystem: simple
     build-commands:
-      - $GOROOT/bin/go build -tags "migrated_fynedo flatpak" -trimpath -ldflags="-s
+      - GOTOOLCHAIN=local $GOROOT/bin/go build -tags "migrated_fynedo flatpak" -trimpath -ldflags="-s
         -w -X main.version=$(cat version.txt)" -o go2tv ./cmd/go2tv
       - install -Dm00755 go2tv $FLATPAK_DEST/bin/go2tv
       - install -Dm00644 assets/linux/$FLATPAK_ID.desktop $FLATPAK_DEST/share/applications/$FLATPAK_ID.desktop
@@ -153,5 +153,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/alexballas/go2tv
-        commit: 733e575c321c1a48da1c96bbf0df3cc628a506e3
+        commit: 4f9a974d25220770518b5caad2c2776108489319
       - go.mod.yml

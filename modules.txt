@@ -7,7 +7,7 @@ fyne.io/systray/internal/generated/notifier
 ## explicit; go 1.18
 github.com/BurntSushi/toml
 github.com/BurntSushi/toml/internal
-# github.com/RoaringBitmap/roaring/v2 v2.30.0
+# github.com/RoaringBitmap/roaring/v2 v2.33.1
 ## explicit; go 1.24.0
 github.com/RoaringBitmap/roaring/v2
 github.com/RoaringBitmap/roaring/v2/internal
@@ -17,7 +17,7 @@ github.com/alexballas/fyne-tooltip
 github.com/alexballas/fyne-tooltip/internal
 github.com/alexballas/fyne-tooltip/internal/shadow
 github.com/alexballas/fyne-tooltip/widget
-# github.com/alexballas/go-ssdp v0.0.4-0.20260524181453-a1b7428979ab
+# github.com/alexballas/go-ssdp v0.0.6-0.20261119000644-effbd3c03632
 ## explicit; go 1.25.0
 github.com/alexballas/go-ssdp
 github.com/alexballas/go-ssdp/internal/multicast
@@ -33,7 +33,7 @@ github.com/alexballas/portal/notification
 github.com/alexballas/portal/openuri
 github.com/alexballas/portal/settings
 github.com/alexballas/portal/settings/appearance
-# github.com/alexballas/refyne/v2 v2.8.114
+# github.com/alexballas/refyne/v2 v2.8.118
 ## explicit; go 1.19
 github.com/alexballas/refyne/v2
 github.com/alexballas/refyne/v2/app
@@ -108,7 +108,7 @@ github.com/alexballas/tunetag/id3v2
 github.com/alexballas/tunetag/mp4
 github.com/alexballas/tunetag/ogg
 github.com/alexballas/tunetag/wav
-# github.com/alexballas/xfilepicker v0.0.0-20260921231749-b5e595de2dba
+# github.com/alexballas/xfilepicker v0.3.0
 ## explicit; go 1.25.0
 github.com/alexballas/xfilepicker/dialog
 # github.com/anacrolix/btree v0.1.1
@@ -119,7 +119,7 @@ github.com/anacrolix/btree/internal/abstract
 ## explicit; go 1.19
 github.com/anacrolix/chansync
 github.com/anacrolix/chansync/events
-# github.com/anacrolix/dht/v2 v2.24.1-0.20260924041734-a9c967f9d68b
+# github.com/anacrolix/dht/v2 v2.25.0
 ## explicit; go 1.26.0
 github.com/anacrolix/dht/v2
 github.com/anacrolix/dht/v2/bep44
@@ -134,34 +134,34 @@ github.com/anacrolix/dht/v2/types
 # github.com/anacrolix/envpprof v1.6.0
 ## explicit; go 1.24
 github.com/anacrolix/envpprof
-# github.com/anacrolix/generics v0.2.0
-## explicit; go 1.18
+# github.com/anacrolix/generics v0.3.0
+## explicit; go 1.21
 github.com/anacrolix/generics
 github.com/anacrolix/generics/heap
 github.com/anacrolix/generics/option
-# github.com/anacrolix/go-libutp v1.5.2-0.20260908013213-836dd42cdde6
+# github.com/anacrolix/go-libutp v1.6.0
 ## explicit; go 1.24.0
 github.com/anacrolix/go-libutp
-# github.com/anacrolix/go-utp v0.0.0-20260908033909-9f1664acf866
+# github.com/anacrolix/go-utp v0.1.0
 ## explicit; go 1.24.0
 github.com/anacrolix/go-utp
 github.com/anacrolix/go-utp/purego
-# github.com/anacrolix/log v0.17.1-0.20251118025802-918f1157b7bb
+# github.com/anacrolix/log v0.18.0
 ## explicit; go 1.19
 github.com/anacrolix/log
 # github.com/anacrolix/missinggo v1.3.0
 ## explicit; go 1.16
 github.com/anacrolix/missinggo
-github.com/anacrolix/missinggo/expect
-github.com/anacrolix/missinggo/httptoo
 github.com/anacrolix/missinggo/inproc
-github.com/anacrolix/missinggo/mime
 # github.com/anacrolix/missinggo/perf v1.0.0
 ## explicit; go 1.12
 github.com/anacrolix/missinggo/perf
-# github.com/anacrolix/missinggo/v2 v2.11.0
+# github.com/anacrolix/missinggo/v2 v2.13.0
 ## explicit; go 1.24.0
 github.com/anacrolix/missinggo/v2
+github.com/anacrolix/missinggo/v2/expect
+github.com/anacrolix/missinggo/v2/httptoo
+github.com/anacrolix/missinggo/v2/mime
 github.com/anacrolix/missinggo/v2/panicif
 github.com/anacrolix/missinggo/v2/pproffd
 github.com/anacrolix/missinggo/v2/pubsub
@@ -170,14 +170,14 @@ github.com/anacrolix/missinggo/v2/resource
 ## explicit; go 1.23.0
 github.com/anacrolix/mmsg
 github.com/anacrolix/mmsg/socket
-# github.com/anacrolix/multiless v0.4.0
-## explicit; go 1.18
+# github.com/anacrolix/multiless v0.5.0
+## explicit; go 1.21
 github.com/anacrolix/multiless
 # github.com/anacrolix/sync v0.6.0
 ## explicit; go 1.22
 github.com/anacrolix/sync
-# github.com/anacrolix/torrent v1.61.1-0.20260927071845-d913b30f520e
-## explicit; go 1.25.0
+# github.com/anacrolix/torrent v1.64.0
+## explicit; go 1.27.0
 github.com/anacrolix/torrent
 github.com/anacrolix/torrent/bencode
 github.com/anacrolix/torrent/dialer
@@ -190,6 +190,7 @@ github.com/anacrolix/torrent/internal/fast
 github.com/anacrolix/torrent/internal/indexed
 github.com/anacrolix/torrent/internal/mytimer
 github.com/anacrolix/torrent/internal/nestedmaps
+github.com/anacrolix/torrent/internal/peer-wire
 github.com/anacrolix/torrent/internal/request-strategy
 github.com/anacrolix/torrent/internal/testutil
 github.com/anacrolix/torrent/internal/zeroio
@@ -232,7 +233,7 @@ github.com/bahlo/generic-list-go
 # github.com/benbjohnson/immutable v0.4.3
 ## explicit; go 1.18
 github.com/benbjohnson/immutable
-# github.com/bits-and-blooms/bitset v1.27.0
+# github.com/bits-and-blooms/bitset v1.30.0
 ## explicit; go 1.16
 github.com/bits-and-blooms/bitset
 # github.com/bradfitz/iter v0.0.0-20191230175014-e8f45d346db8
@@ -241,22 +242,19 @@ github.com/bradfitz/iter
 # github.com/buger/jsonparser v1.6.1
 ## explicit; go 1.13
 github.com/buger/jsonparser
-# github.com/cespare/xxhash v1.1.0
-## explicit
-github.com/cespare/xxhash
 # github.com/cespare/xxhash/v2 v2.3.0
 ## explicit; go 1.11
 github.com/cespare/xxhash/v2
-# github.com/charmbracelet/bubbletea v1.3.10
+# github.com/charmbracelet/bubbletea v1.3.11
 ## explicit; go 1.24.0
 github.com/charmbracelet/bubbletea
 # github.com/charmbracelet/colorprofile v0.4.3
 ## explicit; go 1.25.0
 github.com/charmbracelet/colorprofile
-# github.com/charmbracelet/lipgloss v1.1.0
+# github.com/charmbracelet/lipgloss v1.1.1
 ## explicit; go 1.18
 github.com/charmbracelet/lipgloss
-# github.com/charmbracelet/x/ansi v0.11.9
+# github.com/charmbracelet/x/ansi v0.12.0
 ## explicit; go 1.24.2
 github.com/charmbracelet/x/ansi
 github.com/charmbracelet/x/ansi/parser
@@ -272,6 +270,13 @@ github.com/clipperhouse/displaywidth
 # github.com/clipperhouse/uax29/v2 v2.7.0
 ## explicit; go 1.18
 github.com/clipperhouse/uax29/v2/graphemes
+# github.com/coder/websocket v1.8.15
+## explicit; go 1.23
+github.com/coder/websocket
+github.com/coder/websocket/internal/bpool
+github.com/coder/websocket/internal/errd
+github.com/coder/websocket/internal/util
+github.com/coder/websocket/internal/wsjs
 # github.com/davecgh/go-spew v1.1.1
 ## explicit
 github.com/davecgh/go-spew/spew
@@ -360,7 +365,7 @@ github.com/go-gl/glfw/v3.4/glfw/glfw/src
 ## explicit; go 1.18
 github.com/go-llsqlite/adapter
 github.com/go-llsqlite/adapter/sqlitex
-# github.com/go-llsqlite/crawshaw v0.7.0
+# github.com/go-llsqlite/crawshaw v0.8.0
 ## explicit; go 1.18
 github.com/go-llsqlite/crawshaw
 github.com/go-llsqlite/crawshaw/c
@@ -405,14 +410,7 @@ github.com/gogo/protobuf/proto
 # github.com/google/btree v1.1.3
 ## explicit; go 1.18
 github.com/google/btree
-# github.com/google/go-cmp v0.7.0
-## explicit; go 1.21
-github.com/google/go-cmp/cmp
-github.com/google/go-cmp/cmp/internal/diff
-github.com/google/go-cmp/cmp/internal/flags
-github.com/google/go-cmp/cmp/internal/function
-github.com/google/go-cmp/cmp/internal/value
-# github.com/google/pprof v0.0.0-20261026192309-dbd0ed30aa88
+# github.com/google/pprof v0.0.0-20261202234627-4b15199a2382
 ## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/google/uuid v1.6.0
@@ -445,7 +443,7 @@ github.com/hashicorp/go-retryablehttp
 # github.com/hashicorp/mdns v1.0.7
 ## explicit; go 1.25
 github.com/hashicorp/mdns
-# github.com/huandu/xstrings v1.6.3
+# github.com/huandu/xstrings v1.6.7
 ## explicit; go 1.12
 github.com/huandu/xstrings
 # github.com/jeandeaual/go-locale v0.0.0-20250612000132-0ef82f21eade
@@ -454,7 +452,7 @@ github.com/jeandeaual/go-locale
 # github.com/jsummers/gobmp v0.0.0-20230614200233-a9de23ed2e25
 ## explicit
 github.com/jsummers/gobmp
-# github.com/klauspost/cpuid/v2 v2.4.1
+# github.com/klauspost/cpuid/v2 v2.4.2
 ## explicit; go 1.24.0
 github.com/klauspost/cpuid/v2
 github.com/klauspost/cpuid/v2/topology
@@ -473,16 +471,13 @@ github.com/mattn/go-localereader
 # github.com/mattn/go-runewidth v0.0.31
 ## explicit; go 1.23
 github.com/mattn/go-runewidth
-# github.com/miekg/dns v1.1.73
-## explicit; go 1.25.0
+# github.com/miekg/dns v1.1.74
+## explicit; go 1.26.0
 github.com/miekg/dns
-# github.com/minio/sha256-simd v1.0.1
-## explicit; go 1.17
-github.com/minio/sha256-simd
 # github.com/mitchellh/go-homedir v1.1.0
 ## explicit
 github.com/mitchellh/go-homedir
-# github.com/mr-tron/base58 v1.3.0
+# github.com/mr-tron/base58 v1.3.1
 ## explicit; go 1.11
 github.com/mr-tron/base58/base58
 # github.com/mschoch/smat v0.2.0
@@ -498,21 +493,20 @@ github.com/muesli/cancelreader
 # github.com/muesli/termenv v0.16.0
 ## explicit; go 1.17
 github.com/muesli/termenv
-# github.com/multiformats/go-multihash v0.2.3
-## explicit; go 1.19
+# github.com/multiformats/go-multihash v0.3.0
+## explicit; go 1.26.0
 github.com/multiformats/go-multihash
 github.com/multiformats/go-multihash/core
 github.com/multiformats/go-multihash/register/all
 github.com/multiformats/go-multihash/register/blake2
 github.com/multiformats/go-multihash/register/blake3
-github.com/multiformats/go-multihash/register/miniosha256
 github.com/multiformats/go-multihash/register/murmur3
 github.com/multiformats/go-multihash/register/sha256
 github.com/multiformats/go-multihash/register/sha3
 # github.com/multiformats/go-varint v0.1.0
 ## explicit; go 1.23
 github.com/multiformats/go-varint
-# github.com/ncruces/go-strftime v1.1.0
+# github.com/ncruces/go-strftime v1.2.0
 ## explicit; go 1.24
 github.com/ncruces/go-strftime
 # github.com/nfnt/resize v0.0.0-20180221191011-83c6a9932646
@@ -524,10 +518,10 @@ github.com/nicksnyder/go-i18n/v2/i18n
 github.com/nicksnyder/go-i18n/v2/i18n/template
 github.com/nicksnyder/go-i18n/v2/internal
 github.com/nicksnyder/go-i18n/v2/internal/plural
-# github.com/pion/datachannel v1.6.3
+# github.com/pion/datachannel v1.6.4
 ## explicit; go 1.24.0
 github.com/pion/datachannel
-# github.com/pion/dtls/v3 v3.1.15
+# github.com/pion/dtls/v3 v3.1.16
 ## explicit; go 1.24.0
 github.com/pion/dtls/v3
 github.com/pion/dtls/v3/internal/ciphersuite
@@ -551,7 +545,7 @@ github.com/pion/dtls/v3/pkg/protocol/alert
 github.com/pion/dtls/v3/pkg/protocol/extension
 github.com/pion/dtls/v3/pkg/protocol/handshake
 github.com/pion/dtls/v3/pkg/protocol/recordlayer
-# github.com/pion/ice/v4 v4.4.8
+# github.com/pion/ice/v4 v4.4.10
 ## explicit; go 1.24.0
 github.com/pion/ice/v4
 github.com/pion/ice/v4/internal/atomic
@@ -559,7 +553,7 @@ github.com/pion/ice/v4/internal/fakenet
 github.com/pion/ice/v4/internal/netutil
 github.com/pion/ice/v4/internal/stun
 github.com/pion/ice/v4/internal/taskloop
-# github.com/pion/interceptor v0.1.51
+# github.com/pion/interceptor v0.1.53
 ## explicit; go 1.24.0
 github.com/pion/interceptor
 github.com/pion/interceptor/internal/cc
@@ -592,7 +586,7 @@ github.com/pion/rtp
 github.com/pion/rtp/codecs
 github.com/pion/rtp/codecs/av1/obu
 github.com/pion/rtp/codecs/vp9
-# github.com/pion/sctp v1.12.0
+# github.com/pion/sctp v1.12.2
 ## explicit; go 1.24.0
 github.com/pion/sctp
 # github.com/pion/sdp/v3 v3.0.20
@@ -605,7 +599,7 @@ github.com/pion/srtp/v3
 ## explicit; go 1.24.0
 github.com/pion/stun/v4
 github.com/pion/stun/v4/internal/hmac
-# github.com/pion/transport/v5 v5.1.4
+# github.com/pion/transport/v5 v5.1.6
 ## explicit; go 1.24.0
 github.com/pion/transport/v5
 github.com/pion/transport/v5/deadline
@@ -616,7 +610,7 @@ github.com/pion/transport/v5/reuseport
 github.com/pion/transport/v5/stdnet
 github.com/pion/transport/v5/utils/xor
 github.com/pion/transport/v5/vnet
-# github.com/pion/turn/v5 v5.1.3
+# github.com/pion/turn/v5 v5.1.4
 ## explicit; go 1.24.0
 github.com/pion/turn/v5
 github.com/pion/turn/v5/internal/allocation
@@ -625,7 +619,7 @@ github.com/pion/turn/v5/internal/client
 github.com/pion/turn/v5/internal/ipnet
 github.com/pion/turn/v5/internal/proto
 github.com/pion/turn/v5/internal/server
-# github.com/pion/webrtc/v4 v4.2.26
+# github.com/pion/webrtc/v4 v4.2.29
 ## explicit; go 1.24.0
 github.com/pion/webrtc/v4
 github.com/pion/webrtc/v4/internal/fmtp
@@ -660,10 +654,10 @@ github.com/skratchdot/open-golang/open
 # github.com/spaolacci/murmur3 v1.1.0
 ## explicit
 github.com/spaolacci/murmur3
-# github.com/srwiley/oksvg v0.0.0-20221011165216-be6e8873101c
-## explicit; go 1.17
+# github.com/srwiley/oksvg v0.0.0-20261206015105-b66d710fef9d
+## explicit; go 1.26.0
 github.com/srwiley/oksvg
-# github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef
+# github.com/srwiley/rasterx v0.0.0-20261128054241-78f2104be592
 ## explicit; go 1.17
 github.com/srwiley/rasterx
 # github.com/stretchr/objx v0.8.0
@@ -683,7 +677,7 @@ github.com/tidwall/btree
 # github.com/wlynxg/anet v0.0.5
 ## explicit; go 1.20
 github.com/wlynxg/anet
-# github.com/xo/terminfo v1.2.0
+# github.com/xo/terminfo v1.3.1
 ## explicit; go 1.25
 github.com/xo/terminfo
 # github.com/yeqown/go-qrcode/v2 v2.3.0
@@ -693,7 +687,7 @@ github.com/yeqown/go-qrcode/v2
 ## explicit
 github.com/yeqown/reedsolomon
 github.com/yeqown/reedsolomon/binary
-# github.com/yuin/goldmark v1.8.6
+# github.com/yuin/goldmark v1.8.7
 ## explicit; go 1.22
 github.com/yuin/goldmark
 github.com/yuin/goldmark/ast
@@ -710,11 +704,11 @@ go.etcd.io/bbolt
 go.etcd.io/bbolt/errors
 go.etcd.io/bbolt/internal/common
 go.etcd.io/bbolt/internal/freelist
-# go.opentelemetry.io/auto/sdk v1.2.1
-## explicit; go 1.24.0
+# go.opentelemetry.io/auto/sdk v1.2.2
+## explicit; go 1.25.0
 go.opentelemetry.io/auto/sdk
 go.opentelemetry.io/auto/sdk/internal/telemetry
-# go.opentelemetry.io/otel v1.47.0
+# go.opentelemetry.io/otel v1.48.0
 ## explicit; go 1.26.0
 go.opentelemetry.io/otel
 go.opentelemetry.io/otel/attribute
@@ -728,25 +722,25 @@ go.opentelemetry.io/otel/internal/global
 go.opentelemetry.io/otel/propagation
 go.opentelemetry.io/otel/propagation/internal/hextable
 go.opentelemetry.io/otel/semconv/v1.37.0
-go.opentelemetry.io/otel/semconv/v1.43.0
-# go.opentelemetry.io/otel/log v1.47.0
+go.opentelemetry.io/otel/semconv/v1.45.0
+# go.opentelemetry.io/otel/log v1.48.0
 ## explicit; go 1.26.0
 go.opentelemetry.io/otel/log
 go.opentelemetry.io/otel/log/embedded
-# go.opentelemetry.io/otel/metric v1.47.0
+# go.opentelemetry.io/otel/metric v1.48.0
 ## explicit; go 1.26.0
 go.opentelemetry.io/otel/metric
 go.opentelemetry.io/otel/metric/embedded
-# go.opentelemetry.io/otel/trace v1.47.0
+# go.opentelemetry.io/otel/trace v1.48.0
 ## explicit; go 1.26.0
 go.opentelemetry.io/otel/trace
 go.opentelemetry.io/otel/trace/embedded
 go.opentelemetry.io/otel/trace/internal/telemetry
 go.opentelemetry.io/otel/trace/noop
-# go.yaml.in/yaml/v3 v3.0.5
+# go.yaml.in/yaml/v3 v3.0.6
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
-# go2tv.app/screencast v0.0.0-20261108224428-00685abafafc
+# go2tv.app/screencast v0.0.0-20261123205050-47159f14a4b5
 ## explicit; go 1.25.0
 go2tv.app/screencast/capture
 go2tv.app/screencast/hls
@@ -759,7 +753,7 @@ go2tv.app/screencast/internal/request
 go2tv.app/screencast/internal/session
 go2tv.app/screencast/internal/xdgportal
 go2tv.app/screencast/ts
-# golang.org/x/crypto v0.58.0
+# golang.org/x/crypto v0.60.0
 ## explicit; go 1.26.0
 golang.org/x/crypto/blake2b
 golang.org/x/crypto/blake2s
@@ -770,11 +764,12 @@ golang.org/x/crypto/cryptobyte/asn1
 golang.org/x/crypto/internal/alias
 golang.org/x/crypto/internal/poly1305
 golang.org/x/crypto/sha3
-# golang.org/x/exp v0.0.0-20261014143641-f0251eb4aa3e
+# golang.org/x/exp v0.0.0-20261204235906-32bfc6760be1
 ## explicit; go 1.26.0
 golang.org/x/exp/constraints
-# golang.org/x/image v0.47.0
+# golang.org/x/image v0.48.0
 ## explicit; go 1.26.0
+golang.org/x/image/bmp
 golang.org/x/image/ccitt
 golang.org/x/image/colornames
 golang.org/x/image/draw
@@ -789,10 +784,10 @@ golang.org/x/image/vector
 golang.org/x/image/vp8
 golang.org/x/image/vp8l
 golang.org/x/image/webp
-# golang.org/x/mod v0.42.0
+# golang.org/x/mod v0.43.0
 ## explicit; go 1.26.0
 golang.org/x/mod/semver
-# golang.org/x/net v0.62.0
+# golang.org/x/net v0.63.0
 ## explicit; go 1.26.0
 golang.org/x/net/bpf
 golang.org/x/net/dns/dnsmessage
@@ -811,21 +806,21 @@ golang.org/x/net/internal/socks
 golang.org/x/net/ipv4
 golang.org/x/net/ipv6
 golang.org/x/net/proxy
-# golang.org/x/sync v0.24.0
+# golang.org/x/sync v0.25.0
 ## explicit; go 1.26.0
 golang.org/x/sync/errgroup
 golang.org/x/sync/singleflight
-# golang.org/x/sys v0.49.0
+# golang.org/x/sys v0.50.0
 ## explicit; go 1.26.0
 golang.org/x/sys/cpu
 golang.org/x/sys/plan9
 golang.org/x/sys/unix
 golang.org/x/sys/windows
 golang.org/x/sys/windows/registry
-# golang.org/x/term v0.47.0
+# golang.org/x/term v0.48.0
 ## explicit; go 1.26.0
 golang.org/x/term
-# golang.org/x/text v0.43.0
+# golang.org/x/text v0.44.0
 ## explicit; go 1.26.0
 golang.org/x/text/encoding
 golang.org/x/text/encoding/charmap
@@ -852,15 +847,15 @@ golang.org/x/text/unicode/norm
 # golang.org/x/time v0.16.0
 ## explicit; go 1.26.0
 golang.org/x/time/rate
-# gopkg.in/ini.v1 v1.67.3
+# gopkg.in/ini.v1 v1.68.0
 ## explicit; go 1.13
 gopkg.in/ini.v1
-# lukechampine.com/blake3 v1.4.1
-## explicit; go 1.22
+# lukechampine.com/blake3 v1.5.3
+## explicit; go 1.23
 lukechampine.com/blake3
 lukechampine.com/blake3/bao
 lukechampine.com/blake3/guts
-# modernc.org/libc v1.79.1
+# modernc.org/libc v1.83.0
 ## explicit; go 1.26.0
 modernc.org/libc
 modernc.org/libc/errno
@@ -870,6 +865,7 @@ modernc.org/libc/grp
 modernc.org/libc/honnef.co/go/netdb
 modernc.org/libc/langinfo
 modernc.org/libc/limits
+modernc.org/libc/locale
 modernc.org/libc/netdb
 modernc.org/libc/netinet/in
 modernc.org/libc/poll
@@ -891,10 +887,10 @@ modernc.org/libc/wctype
 # modernc.org/mathutil v1.7.1
 ## explicit; go 1.21
 modernc.org/mathutil
-# modernc.org/memory v1.12.1
+# modernc.org/memory v1.13.1
 ## explicit; go 1.23.0
 modernc.org/memory
-# modernc.org/sqlite v1.61.0
+# modernc.org/sqlite v1.64.0
 ## explicit; go 1.26.0
 modernc.org/sqlite/lib
 # zombiezen.com/go/sqlite v1.4.2
