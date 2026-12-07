@@ -153,5 +153,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/alexballas/go2tv
-        commit: 4f9a974d25220770518b5caad2c2776108489319
+        commit: ef7d3bb546858d7f2e371dba2ca1f9069e964b0d
       - go.mod.yml
