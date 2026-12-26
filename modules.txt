@@ -33,7 +33,7 @@ github.com/alexballas/portal/notification
 github.com/alexballas/portal/openuri
 github.com/alexballas/portal/settings
 github.com/alexballas/portal/settings/appearance
-# github.com/alexballas/refyne/v2 v2.8.118
+# github.com/alexballas/refyne/v2 v2.8.119
 ## explicit; go 1.19
 github.com/alexballas/refyne/v2
 github.com/alexballas/refyne/v2/app
@@ -108,7 +108,7 @@ github.com/alexballas/tunetag/id3v2
 github.com/alexballas/tunetag/mp4
 github.com/alexballas/tunetag/ogg
 github.com/alexballas/tunetag/wav
-# github.com/alexballas/xfilepicker v0.3.0
+# github.com/alexballas/xfilepicker v0.3.1
 ## explicit; go 1.25.0
 github.com/alexballas/xfilepicker/dialog
 # github.com/anacrolix/btree v0.1.1
@@ -740,7 +740,7 @@ go.opentelemetry.io/otel/trace/noop
 # go.yaml.in/yaml/v3 v3.0.6
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
-# go2tv.app/screencast v0.0.0-20261123205050-47159f14a4b5
+# go2tv.app/screencast v0.0.0-20261220125559-a6d8f21af3bf
 ## explicit; go 1.25.0
 go2tv.app/screencast/capture
 go2tv.app/screencast/hls
@@ -787,7 +787,7 @@ golang.org/x/image/webp
 # golang.org/x/mod v0.43.0
 ## explicit; go 1.26.0
 golang.org/x/mod/semver
-# golang.org/x/net v0.63.0
+# golang.org/x/net v0.64.0
 ## explicit; go 1.26.0
 golang.org/x/net/bpf
 golang.org/x/net/dns/dnsmessage
@@ -850,6 +850,9 @@ golang.org/x/time/rate
 # gopkg.in/ini.v1 v1.68.0
 ## explicit; go 1.13
 gopkg.in/ini.v1
+# howett.net/plist v1.0.1
+## explicit; go 1.12
+howett.net/plist
 # lukechampine.com/blake3 v1.5.3
 ## explicit; go 1.23
 lukechampine.com/blake3
