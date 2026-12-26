@@ -1,3 +1,3 @@
 # Flatpak Go2TV
 
-![](https://i.imgur.com/Ga3hLJM.gif)
+![Go2TV](https://raw.githubusercontent.com/alexballas/go2tv/v3.0.0/assets/screenshots/gui-airplay-light.png)
