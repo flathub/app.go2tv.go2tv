@@ -1,6 +1,6 @@
 app-id: app.go2tv.go2tv
 runtime: org.freedesktop.Platform
-runtime-version: &runtime-version '25.08'
+runtime-version: &runtime-version '26.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.golang
@@ -143,6 +143,10 @@ modules:
 
   - name: go2tv
     buildsystem: simple
+    build-options:
+      env:
+        # libpipewire-0.3.pc in the 26.08 SDK carries this flag; cgo rejects it by default
+        CGO_CFLAGS_ALLOW: -fno-strict-overflow
     build-commands:
       - GOTOOLCHAIN=local $GOROOT/bin/go build -tags "migrated_fynedo flatpak" -trimpath -ldflags="-s
         -w -X main.version=$(cat version.txt)" -o go2tv ./cmd/go2tv
@@ -153,5 +157,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/alexballas/go2tv
-        commit: ef7d3bb546858d7f2e371dba2ca1f9069e964b0d
+        commit: d0fcfc5cf8a4f8c30806a7ec9cc695b794f030bc
       - go.mod.yml
